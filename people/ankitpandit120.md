@@ -8,7 +8,7 @@ work_mode: remote
 location: India
 timezone: UTC+05:30
 areas: Python, AI tooling, developer tools, data validation, regression testing
-links: https://ankitpandit.dev
+links: https://ankitpandit.dev, https://www.linkedin.com/in/ankitpandit1
 ---
 
 ## What I can do for you
@@ -23,4 +23,4 @@ I build AI-powered products and developer tools, and help teams find and fix edg
 
 ## How to reach me
 
-Through my website linked above.
+Through my website or LinkedIn profile linked above.
