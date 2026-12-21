@@ -21,6 +21,11 @@ I build AI-powered products and developer tools, and help teams find and fix edg
 - [AutoXGBoost #210](https://github.com/esploro-group/autoxgb/pull/210) made drift reports flag features that become entirely missing in incoming data.
 - [AutoXGBoost #166](https://github.com/esploro-group/autoxgb/pull/166) added input validation and regression coverage for the time-series splitter.
 
+### Other open-source work
+
+- [Agent Engineering Suite #33](https://github.com/hpoenixf/agent-engineering-suite/pull/33) added calendar and record validation so malformed inputs do not skew a pull request review-time report.
+- [T10 Novel Reader #12](https://github.com/123wzx515/t10-novel-reader/pull/12) fixed UTF-16 imports without a byte-order mark and added regression tests for both byte orders.
+
 ## How to reach me
 
 Through my website linked above.
